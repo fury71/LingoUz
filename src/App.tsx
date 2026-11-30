@@ -206,7 +206,7 @@ const QUESTION_BANK: Record<string, QuestionItem> = {
   q2: {
     id: 'q2',
     type: 'choice',
-    prompt: '"Where did I put my bag?" — ma'nosi nima?',
+    prompt: `Where did I put my bag? — ma'nosi nima?`,
     sourceText: 'Where did I put my bag?',
     audioText: 'Where did I put my bag?',
     hint: '"Where did I put..." — Qayerga qo‘ydim?',
