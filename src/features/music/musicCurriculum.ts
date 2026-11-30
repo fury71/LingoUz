@@ -1,0 +1,78 @@
+import { MusicUnit } from '../../types';
+
+export const NOTE_COLORS: Record<string, { label: string; bg: string; lip: string }> = {
+  C4: { label: 'Do (C)', bg: '#CE82FF', lip: '#A568CC' },
+  D4: { label: 'Re (D)', bg: '#FF9600', lip: '#E58600' },
+  E4: { label: 'Mi (E)', bg: '#22C55E', lip: '#16A34A' },
+  F4: { label: 'Fa (F)', bg: '#CC348D', lip: '#9D174D' },
+  G4: { label: 'Sol (G)', bg: '#1CB0F6', lip: '#1899D6' },
+  A4: { label: 'Lya (A)', bg: '#FF4B4B', lip: '#EA2B2B' },
+  B4: { label: 'Si (B)', bg: '#00CD9C', lip: '#059669' },
+  C5: { label: 'Do2 (C5)', bg: '#CE82FF', lip: '#A568CC' },
+};
+
+export const MUSIC_UNITS: MusicUnit[] = [
+  {
+    id: 'music-01',
+    number: 1,
+    titleUz: 'Ilk notalar: Do, Re, Mi',
+    subtitleUz: 'Tushayotgan notalar ritm o‘yini',
+    kind: 'falling_notes',
+    notes: ['C4', 'D4', 'E4', 'C4', 'E4', 'D4'],
+    timeSignature: '4/4',
+  },
+  {
+    id: 'music-02',
+    number: 2,
+    titleUz: 'Ritm bo‘shliqlarini to‘ldiring',
+    subtitleUz: 'Chorak, sakkizlik, yarim nota va pauza',
+    kind: 'rhythm_fill',
+    notes: ['C4', 'C4', 'E4'],
+    timeSignature: '4/4',
+  },
+  {
+    id: 'music-03',
+    number: 3,
+    titleUz: 'Nota chizig‘ini o‘qish',
+    subtitleUz: 'Skripka kalitida notalarni tanib oling',
+    kind: 'staff_id',
+    notes: ['C4', 'E4', 'G4', 'F4'],
+    timeSignature: '4/4',
+  },
+  {
+    id: 'music-04',
+    number: 4,
+    titleUz: 'Quloq bilan aniqlash',
+    subtitleUz: 'Eshitgan notangizni pianinodan toping',
+    kind: 'sound_match',
+    notes: ['D4', 'G4', 'A4', 'C5'],
+    timeSignature: '4/4',
+  },
+  {
+    id: 'music-05',
+    number: 5,
+    titleUz: '3/4 Vals ritmini chaling',
+    subtitleUz: 'Ritm bo‘yicha ekranga bosing',
+    kind: 'tap_rhythm',
+    notes: ['E4', 'G4', 'B4'],
+    timeSignature: '3/4',
+  },
+  {
+    id: 'music-06',
+    number: 6,
+    titleUz: 'Do major gammasini tuzish',
+    subtitleUz: 'Notalarni pastdan yuqoriga tering',
+    kind: 'scale_build',
+    notes: ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5'],
+    timeSignature: '4/4',
+  },
+  {
+    id: 'music-07',
+    number: 7,
+    titleUz: 'Kuy aks-sadosi (Melody Echo)',
+    subtitleUz: 'Eshitgan qisqa kuyni takrorlang',
+    kind: 'melody_echo',
+    notes: ['C4', 'E4', 'G4', 'E4', 'C4'],
+    timeSignature: '4/4',
+  },
+];

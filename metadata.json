@@ -1,0 +1,10 @@
+{
+  "name": "LingoUz — Til va ko'nikmalarni o'rganish platformasi",
+  "description": "O'zbek tilida so'zlashuvchilar uchun ingliz tili, 40+ tillar, matematika, shaxmat va musiqani o'yinlashtirilgan tarzda o'rganish ilovasi.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
