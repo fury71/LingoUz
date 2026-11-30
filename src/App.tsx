@@ -278,7 +278,7 @@ const QUESTION_BANK: Record<string, QuestionItem> = {
   q8: {
     id: 'q8',
     type: 'choice',
-    prompt: '"I am learning English every day." — ma'nosi nima?',
+    prompt: `I am learning English every day. — ma'nosi nima?`,
     sourceText: 'I am learning English every day.',
     audioText: 'I am learning English every day.',
     hint: '"every day" — har kuni.',
